@@ -5,13 +5,13 @@ AND,((DOMAIN-SUFFIX,ommmg.xyz),(DOMAIN-KEYWORD,dsl))
 AND,((DOMAIN-SUFFIX,ommmg.xyz),(DOMAIN-KEYWORD,ods))
 AND,((DOMAIN-SUFFIX,ommmg.xyz),(DOMAIN-KEYWORD,rfc))
 IP-CIDR,82.158.226.32/32,no-resolve
+IP-CIDR,43.165.183.135/32,no-resolve
 DOMAIN,api.pennmax.cloud
 DOMAIN-KEYWORD,v2-tun
 DOMAIN-KEYWORD,v2tun
 DOMAIN-KEYWORD,y-too
 DOMAIN-KEYWORD,ytoo
 DOMAIN,captive.apple.com
-IP-CIDR,43.165.183.135/32,no-resolve
 DOMAIN-SUFFIX,po0.io
 DOMAIN-SUFFIX,hetzner.com
 DOMAIN-SUFFIX,lala.gg
