@@ -11,8 +11,8 @@ payload:
   - DOMAIN-KEYWORD,ytoo
   - PROCESS-NAME,cmd.exe
   - PROCESS-NAME,iperf3.exe
-  - DOMAIN-SUFFIX,api.ipify.org
   - DOMAIN,captive.apple.com
+  - DOMAIN-SUFFIX,po0.io
   - DOMAIN-SUFFIX,hetzner.com
   - DOMAIN-SUFFIX,lala.gg
   - DOMAIN-SUFFIX,gateway.push-apple.com.akadns.net
