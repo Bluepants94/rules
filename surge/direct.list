@@ -11,6 +11,7 @@ DOMAIN-KEYWORD,v2tun
 DOMAIN-KEYWORD,y-too
 DOMAIN-KEYWORD,ytoo
 DOMAIN,captive.apple.com
+IP-CIDR,43.165.183.135/32,no-resolve
 DOMAIN-SUFFIX,po0.io
 DOMAIN-SUFFIX,hetzner.com
 DOMAIN-SUFFIX,lala.gg
