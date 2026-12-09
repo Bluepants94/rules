@@ -5,6 +5,7 @@ payload:
   - AND,((DOMAIN-SUFFIX,ommmg.xyz),(DOMAIN-KEYWORD,rfc))
   - IP-CIDR,82.158.226.32/32,no-resolve
   - DOMAIN,api.pennmax.cloud
+  - IP-CIDR,43.165.183.135/32,no-resolve
   - DOMAIN-KEYWORD,v2-tun
   - DOMAIN-KEYWORD,v2tun
   - DOMAIN-KEYWORD,y-too
