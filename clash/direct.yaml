@@ -13,9 +13,6 @@ payload:
   - PROCESS-NAME,cmd.exe
   - PROCESS-NAME,iperf3.exe
   - DOMAIN,captive.apple.com
-  - DOMAIN-SUFFIX,po0.io
-  - DOMAIN-SUFFIX,po0.com
-  - DOMAIN-KEYWORD,po0
   - DOMAIN-SUFFIX,hetzner.com
   - DOMAIN-SUFFIX,lala.gg
   - DOMAIN-SUFFIX,gateway.push-apple.com.akadns.net
